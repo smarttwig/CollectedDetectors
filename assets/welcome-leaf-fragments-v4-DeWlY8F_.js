@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XkEPn9q7.js";var t,n=e((()=>{t=`/assets/welcome-leaf-fragments-v4-CJn04lKe.webp`}));export{t as n,n as t};
